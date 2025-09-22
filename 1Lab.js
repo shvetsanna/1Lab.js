@@ -32,20 +32,19 @@ refBook.pages = 200;
 console.log("book.pages =", book.pages); // 200
 console.log("------------------");
 
-// 4. Робота з об’єктиами
-const person = {
-  name: 'Anna Shvets',
-  born: 2009,
-  birthCity: 'Kyiv',
-  position: 'student'
-};
+// 4. Масив змішаних типів
+const items = [10, "Hello", false, 7.5, "World", true];
+console.log("items:", items);
+console.log("Чи масив items?", Array.isArray(items));
+console.log("------------------");
 
-person.city = 'Bundoran';  
+// 5. Підрахунок кількості типів у масиві
+let counter = { numbers: 0, strings: 0, booleans: 0 };
 
-console.log(person);
-console.log("typeof person:", typeof person);
-console.log("Array.isArray(person):", Array.isArray(person));
-console.log("-----------------------");
+for (let el of items) {
+  if (typeof el === "number") counter.numbers++;
+  else if (typeof el === "string") counter.strings++;
+  else if (typeof el === "boolean") counter.booleans++;
+}
 
-
-
+console.log("Підрахунок типів:", counter);
