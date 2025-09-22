@@ -31,3 +31,21 @@ refBook.pages = 200;
 
 console.log("book.pages =", book.pages); // 200
 console.log("------------------");
+
+// 4. Робота з об’єктиами
+const person = {
+  name: 'Anna Shvets',
+  born: 2009,
+  birthCity: 'Kyiv',
+  position: 'student'
+};
+
+person.city = 'Bundoran';  
+
+console.log(person);
+console.log("typeof person:", typeof person);
+console.log("Array.isArray(person):", Array.isArray(person));
+console.log("-----------------------");
+
+
+
